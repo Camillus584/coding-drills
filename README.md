@@ -13,4 +13,4 @@ One small drill a day. Each solution in this repository is written by me, Camill
 
 | Day | Date | Topic | Status |
 | --- | --- | --- | --- |
-| 1 | 2026-12-19 | Loops + modulo, strings, arrays | In progress |
+| 1 | 2026-12-19 | Loops + modulo, strings, arrays | Done |
